@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="Friendly, trusted motherhood and child development guidance for every little step.">
+  <title>Little Steps — Growing together</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Little Steps home"><span class="brand-mark">✳</span> little steps</a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#stages" data-i18n="navStages">Stages</a>
+      <a href="#topics" data-i18n="navTopics">Topics</a>
+      <a href="#questions" data-i18n="navQuestions">Common questions</a>
+      <a href="#trust" data-i18n="navTrust">Our approach</a>
+    </nav>
+    <div class="header-actions">
+      <label class="sr-only" for="language">Language</label>
+      <select id="language" class="language-select" aria-label="Choose language">
+        <option value="en">English</option><option value="si">සිංහල</option><option value="ta">தமிழ்</option>
+      </select>
+      <button class="button button-dark sign-in">Sign in</button>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="eyebrow">A little guidance for the big journey</span></div>
+        <h1 data-i18n="heroTitle">For all the little questions that come with <em>growing up.</em></h1>
+        <p class="hero-description" data-i18n="heroDesc">A friendly place for Sri Lankan parents and caregivers to find clear, thoughtful guidance through every stage of childhood.</p>
+        <form class="search-box" id="search-form" role="search">
+          <span class="search-icon">⌕</span>
+          <input id="search-input" type="search" placeholder="What would you like to know?" aria-label="Search questions and guides">
+          <button type="submit" aria-label="Search">Search <span>→</span></button>
+        </form>
+        <div class="search-hint"><span>Popular:</span> <button class="quick-search" data-query="sleep">Sleep</button><button class="quick-search" data-query="feeding">Feeding</button><button class="quick-search" data-query="development">Development</button></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a parent holding a baby">
+        <div class="sun"></div><div class="art-blob"></div>
+        <div class="plant plant-one">✳</div><div class="plant plant-two">✳</div>
+        <div class="parent-illustration"><div class="hair"></div><div class="face"></div><div class="body"></div><div class="baby"><div class="baby-head"></div><div class="baby-body"></div></div></div>
+        <div class="floating-note"><span>♡</span><div><strong>One step at a time</strong><small>You’re doing better than you think.</small></div></div>
+        <span class="art-caption">A little support, along the way.</span>
+      </div>
+    </section>
+
+    <section class="section stages-section" id="stages">
+      <div class="section-heading">
+        <div><div class="eyebrow">01 / FIND YOUR STAGE</div><h2 data-i18n="stageTitle">Every age has its <em>own little milestones.</em></h2></div>
+        <p data-i18n="stageDesc">Start with the stage your child is in. We’ll help you find information that feels relevant right now.</p>
+      </div>
+      <div class="stage-grid">
+        <button class="stage-card baby-stage" data-stage="baby">
+          <span class="stage-number">01</span><span class="stage-emoji">☼</span><span class="stage-age">0–12 MONTHS</span><strong>Baby</strong><span class="stage-copy">The first year of discovery, care and connection.</span><span class="card-arrow">↗</span>
+        </button>
+        <button class="stage-card toddler-stage" data-stage="toddler">
+          <span class="stage-number">02</span><span class="stage-emoji">✿</span><span class="stage-age">1–3 YEARS</span><strong>Toddler</strong><span class="stage-copy">Big feelings, new words and growing independence.</span><span class="card-arrow">↗</span>
+        </button>
+        <button class="stage-card preschool-stage" data-stage="preschool">
+          <span class="stage-number">03</span><span class="stage-emoji">✳</span><span class="stage-age">3–5 YEARS</span><strong>Preschooler</strong><span class="stage-copy">Building confidence, friendships and everyday skills.</span><span class="card-arrow">↗</span>
+        </button>
+      </div>
+      <button class="text-link clear-filter" hidden>Show all stages <span>→</span></button>
+    </section>
+
+    <section class="section topics-section" id="topics">
+      <div class="section-heading">
+        <div><div class="eyebrow">02 / EXPLORE BY TOPIC</div><h2>Good information for <em>everyday moments.</em></h2></div>
+        <p>From feeding and sleep to feelings and development, explore the questions that come up along the way.</p>
+      </div>
+      <div class="topic-grid">
+        <button class="topic-card" data-topic="feeding"><span class="topic-icon peach">♡</span><span><strong>Feeding & nutrition</strong><small>Mealtimes, milk and first foods</small></span><span class="topic-arrow">↗</span></button>
+        <button class="topic-card" data-topic="health"><span class="topic-icon green">✚</span><span><strong>Health & wellness</strong><small>Everyday health and when to seek help</small></span><span class="topic-arrow">↗</span></button>
+        <button class="topic-card" data-topic="development"><span class="topic-icon yellow">✳</span><span><strong>Growth & development</strong><small>Milestones, play and learning</small></span><span class="topic-arrow">↗</span></button>
+        <button class="topic-card" data-topic="sleep"><span class="topic-icon lavender">☾</span><span><strong>Sleep & routines</strong><small>Rest, naps and bedtime</small></span><span class="topic-arrow">↗</span></button>
+        <button class="topic-card" data-topic="care"><span class="topic-icon blue">❋</span><span><strong>Hygiene & personal care</strong><small>Bathing, skin and daily care</small></span><span class="topic-arrow">↗</span></button>
+        <button class="topic-card" data-topic="emotions"><span class="topic-icon pink">♡</span><span><strong>Behaviour & emotions</strong><small>Big feelings and gentle guidance</small></span><span class="topic-arrow">↗</span></button>
+        <button class="topic-card" data-topic="safety"><span class="topic-icon orange">＋</span><span><strong>Safety & first aid</strong><small>Safer spaces and urgent situations</small></span><span class="topic-arrow">↗</span></button>
+        <button class="topic-card" data-topic="motherhood"><span class="topic-icon sage">☘</span><span><strong>Motherhood & wellbeing</strong><small>Caring for the caregiver, too</small></span><span class="topic-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="questions-section" id="questions">
+      <div class="section questions-inner">
+        <div class="section-heading">
+          <div><div class="eyebrow">03 / START WITH A QUESTION</div><h2>Little questions. <em>Clearer answers.</em></h2></div>
+          <p>Some of the questions parents ask most often. Choose one to explore a short guide and its references.</p>
+        </div>
+        <div class="filter-row"><div class="filter-label">SHOW ME</div><div class="filter-pills" id="stage-filters"><button class="filter-pill active" data-filter="all">All stages</button><button class="filter-pill" data-filter="baby">Baby</button><button class="filter-pill" data-filter="toddler">Toddler</button><button class="filter-pill" data-filter="preschool">Preschooler</button></div><span class="result-count" id="result-count"></span></div>
+        <div class="faq-list" id="faq-list"></div>
+        <div class="empty-state" id="empty-state" hidden>No matching questions yet. Try another search or explore a topic above.</div>
+        <div class="questions-bottom"><span>Can’t find what you’re looking for?</span><button class="text-link" id="ask-question">Suggest a question <span>→</span></button></div>
+      </div>
+    </section>
+
+    <section class="trust-section section" id="trust">
+      <div class="trust-illustration"><div class="trust-circle">✳</div><div class="trust-card"><span>OUR PROMISE</span><strong>Carefully considered.<br>Clearly explained.</strong><small>Because trust matters.</small></div></div>
+      <div class="trust-copy"><div class="eyebrow">04 / BUILT ON TRUST</div><h2>Helpful guidance should feel <em>human and dependable.</em></h2><p>Parenting advice is everywhere. We aim to make it easier to find information that is understandable, locally relevant and grounded in credible sources.</p><ul><li><span>✓</span> Sources made visible, not hidden</li><li><span>✓</span> Clear language without unnecessary jargon</li><li><span>✓</span> Content reviewed by qualified professionals before publication</li><li><span>✓</span> Guidance that respects different families and experiences</li></ul><a href="#about" class="text-link">How we approach content <span>→</span></a></div>
+    </section>
+
+    <section class="closing-cta"><div class="cta-decoration">✳</div><div class="eyebrow">A JOURNEY, NOT A RACE</div><h2>You don’t have to figure<br>it all out <em>at once.</em></h2><p>Find a little clarity for whatever today brings.</p><a href="#questions" class="button button-light">Explore common questions <span>→</span></a></section>
+  </main>
+
+  <footer class="site-footer" id="about"><a class="brand" href="#"><span class="brand-mark">✳</span> little steps</a><p>A little guidance for the big journey.</p><div class="footer-links"><a href="#trust">About & trust</a><a href="#questions">Knowledge centre</a><a href="#stages">Child stages</a></div><div class="footer-bottom"><span>© 2026 Little Steps · Prototype</span><span>Content in this demo is illustrative and not medical advice.</span></div></footer>
+
+  <dialog id="article-dialog" class="modal"><button class="modal-close" aria-label="Close">×</button><div class="modal-eyebrow" id="modal-meta"></div><h2 id="modal-title"></h2><div class="modal-content" id="modal-content"></div><div class="source-box"><strong>Sources & review</strong><p id="modal-source"></p><small>This is demonstration content, not a clinically reviewed guide. Always consult a qualified healthcare professional for advice about your child.</small></div></dialog>
+  <dialog id="info-dialog" class="modal compact-modal"><button class="modal-close" aria-label="Close">×</button><div class="modal-eyebrow">LITTLE STEPS</div><h2 id="info-title">Welcome</h2><p id="info-copy"></p><button class="button button-dark modal-ok">Got it</button></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
